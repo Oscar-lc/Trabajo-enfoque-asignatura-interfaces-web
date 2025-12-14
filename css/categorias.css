@@ -1,0 +1,470 @@
+  @media screen and (min-width: 1024px){
+  body {
+        background-color: #F0F7F0; /* márgenes en blanco */
+        margin: 0;
+        padding: 0;
+        color:hsl(110, 41%, 40%);
+        font-family: "Quicksand";
+        font-weight: bolder;
+    }
+    
+   #fondo{
+        max-width: 1200px;
+        margin: 0 auto;      
+    }
+
+    
+    @font-face { 
+        font-family: Source;
+        src: url(/tipografia/Source/Live\ Source\ -\ Demo.ttf);  /* Marca */
+    }
+
+    @font-face { 
+        font-family: Quicksand;   
+        src: url(/tipografia/Quicksand/Quicksand_Light.otf); /* Resto de titulares y texto */
+    }  
+    
+    #marca h1{
+        font-family: "Source", sans-serif;
+        font-size: 550%;
+        color: #4A8F3C;             
+    }
+    
+    #marca{       
+        width: 1300px;
+        height: 160px;
+        display: flex; 
+        align-items: center;
+        justify-content: center
+    }
+
+    #cabecera{
+        display: flex;       
+        height: 160px;  
+               
+    }
+
+    #cabecera img {
+        width: 160px;
+        height: 160px;
+    }
+
+    /* MAIN */  
+    .container{       
+        width: 100%;
+        height: auto;
+        margin-top: 16px;
+        text-align: center;
+        margin-left: 260px;
+    }
+
+    .flex{
+        display: flex;
+        align-items: center;        
+    }
+
+    .linea1{
+        margin-left: 14px;
+        margin-right: 10px;
+        width: 60px;
+    }
+
+    .imagen{
+        width: 80px;
+        height: 80px;
+        margin-right: 10px;
+    }
+
+    .signos{
+        width: 22px;
+        height: 22px;       
+    }
+ 
+
+    .boton_comprar{
+        width: 100px;  
+        margin-left: 14px;     
+        font-family: "Quicksand";
+        font-weight: bold;
+        padding: 3px;   
+        border-radius: 10px;
+        color: white;
+        background-color:  #50c878;
+        padding-left: 10px;
+        padding-right: 10px; 
+    }
+
+    p{
+        display: inline;      
+    }
+
+    input{
+        width: 22px;
+        text-align: center;
+    }
+
+    /* RESULTADO */
+
+    .container2{
+       text-align: center;
+       margin-left: 410px;
+    }
+
+    #resultado{
+        width: 60px;  
+        margin-top: 20px;  
+        font-size: 16px;  
+        font-weight: bold;
+    }
+
+    /* Enlace a página principal */
+    .casa{
+        width: 50px;
+        height: 50px;
+        margin-top: 40px;        
+    }
+
+    /* PIE */
+        h2{
+        font-family: "Quicksand";
+        text-align: center;
+        
+    }
+
+    .pie{       
+        display:flex;
+        justify-content: center;
+        font-family: "Quicksand";
+        font-weight: bold;
+    }
+
+    .datos{           
+        width: 420px;
+        align-content: center;
+        padding-left: 20px;   
+    }
+
+    .datos2{
+        display: block;
+    } 
+
+    #borde_pie{
+        border: solid 2px green;        
+    }
+
+}
+
+    
+/* CSS para tablet mínimo de 768 px y máximo de 1023 pixeles de ancho */
+@media screen and (min-width: 768px) and (max-width: 1023px) {
+      body {
+        background-color: #F0F7F0; /* márgenes en blanco */
+        margin: 0;
+        padding: 0;
+        color:hsl(110, 41%, 40%);
+        font-family: "Quicksand";
+        font-weight: bolder;
+    }
+    
+   #fondo{
+        max-width: 1200px;
+        margin: 0 auto;      
+    }
+
+    
+    @font-face { 
+        font-family: Source;
+        src: url(/tipografia/Source/Live\ Source\ -\ Demo.ttf);  /* Marca */
+    }
+
+    @font-face { 
+        font-family: Quicksand;   
+        src: url(/tipografia/Quicksand/Quicksand_Light.otf); /* Resto de titulares y texto */
+    }  
+    
+    #marca h1{
+        font-family: "Source", sans-serif;
+        font-size: 550%;
+        color: #4A8F3C;             
+    }
+    
+    #marca{       
+        width: 1300px;
+        height: 160px;
+        display: flex; 
+        align-items: center;
+        justify-content: center
+    }
+
+    #cabecera{
+        display: flex;       
+        height: 160px;  
+               
+    }
+
+    #cabecera img {
+        width: 160px;
+        height: 160px;
+    }
+
+    /* MAIN */  
+    .container{       
+        width: 100%;
+        height: auto;
+        margin-top: 16px;
+        text-align: center;
+        margin-left: 260px;
+    }
+
+    .flex{
+        display: flex;
+        align-items: center;        
+    }
+
+    .linea1{
+        margin-left: 14px;
+        margin-right: 10px;
+        width: 60px;
+    }
+
+    .imagen{
+        width: 80px;
+        height: 80px;
+        margin-right: 10px;
+    }
+
+    .signos{
+        width: 22px;
+        height: 22px;       
+    }
+ 
+
+    .boton_comprar{
+        width: 100px;  
+        margin-left: 14px;     
+        font-family: "Quicksand";
+        font-weight: bold;
+        padding: 3px;   
+        border-radius: 10px;
+        color: white;
+        background-color:  #50c878;
+        padding-left: 10px;
+        padding-right: 10px; 
+    }
+
+    p{
+        display: inline;      
+    }
+
+    input{
+        width: 22px;
+        text-align: center;
+    }
+
+    /* RESULTADO */
+
+    .container2{
+       text-align: center;
+       margin-left: 410px;
+    }
+
+    #resultado{
+        width: 60px;  
+        margin-top: 20px;  
+        font-size: 16px;  
+        font-weight: bold;
+    }
+
+    /* Enlace a página principal */
+    .casa{
+        width: 50px;
+        height: 50px;
+        margin-top: 40px;        
+    }
+
+    /* PIE */
+        h2{
+        font-family: "Quicksand";
+        text-align: center;
+        
+    }
+
+    .pie{       
+        display:flex;
+        justify-content: center;
+        font-family: "Quicksand";
+        font-weight: bold;
+    }
+
+    .datos{           
+        width: 420px;
+        align-content: center;
+        padding-left: 20px;   
+    }
+
+    .datos2{
+        display: block;
+    } 
+
+    #borde_pie{
+        border: solid 2px green;        
+    }
+
+}
+
+/* CSS para moviles con pantalla máximo de 767 px de ancho */
+@media screen and (max-width: 767px) {
+      body {
+        background-color: #F0F7F0; /* márgenes en blanco */
+        margin: 0;
+        padding: 0;
+        color:hsl(110, 41%, 40%);
+        font-family: "Quicksand";
+        font-weight: bolder;
+    }
+    
+   #fondo{
+        max-width: 1200px;
+        margin: 0 auto;      
+    }
+
+    
+    @font-face { 
+        font-family: Source;
+        src: url(/tipografia/Source/Live\ Source\ -\ Demo.ttf);  /* Marca */
+    }
+
+    @font-face { 
+        font-family: Quicksand;   
+        src: url(/tipografia/Quicksand/Quicksand_Light.otf); /* Resto de titulares y texto */
+    }  
+    
+    #marca h1{
+        font-family: "Source", sans-serif;
+        font-size: 550%;
+        color: #4A8F3C;             
+    }
+    
+    #marca{       
+        width: 1300px;
+        height: 160px;
+        display: flex; 
+        align-items: center;
+        justify-content: center
+    }
+
+    #cabecera{
+        display: flex;       
+        height: 160px;  
+               
+    }
+
+    #cabecera img {
+        width: 160px;
+        height: 160px;
+    }
+
+    /* MAIN */  
+    .container{       
+        width: 100%;
+        height: auto;
+        margin-top: 16px;
+        text-align: center;
+        margin-left: 260px;
+    }
+
+    .flex{
+        display: flex;
+        align-items: center;        
+    }
+
+    .linea1{
+        margin-left: 14px;
+        margin-right: 10px;
+        width: 60px;
+    }
+
+    .imagen{
+        width: 80px;
+        height: 80px;
+        margin-right: 10px;
+    }
+
+    .signos{
+        width: 22px;
+        height: 22px;       
+    }
+ 
+
+    .boton_comprar{
+        width: 100px;  
+        margin-left: 14px;     
+        font-family: "Quicksand";
+        font-weight: bold;
+        padding: 3px;   
+        border-radius: 10px;
+        color: white;
+        background-color:  #50c878;
+        padding-left: 10px;
+        padding-right: 10px; 
+    }
+
+    p{
+        display: inline;      
+    }
+
+    input{
+        width: 22px;
+        text-align: center;
+    }
+
+    /* RESULTADO */
+
+    .container2{
+       text-align: center;
+       margin-left: 410px;
+    }
+
+    #resultado{
+        width: 60px;  
+        margin-top: 20px;  
+        font-size: 16px;  
+        font-weight: bold;
+    }
+
+    /* Enlace a página principal */
+    .casa{
+        width: 50px;
+        height: 50px;
+        margin-top: 40px;        
+    }
+
+    /* PIE */
+        h2{
+        font-family: "Quicksand";
+        text-align: center;
+        
+    }
+
+    .pie{       
+        display:flex;
+        justify-content: center;
+        font-family: "Quicksand";
+        font-weight: bold;
+    }
+
+    .datos{           
+        width: 420px;
+        align-content: center;
+        padding-left: 20px;   
+    }
+
+    .datos2{
+        display: block;
+    } 
+
+    #borde_pie{
+        border: solid 2px green;        
+    }
+
+}

@@ -1,0 +1,737 @@
+ /* CSS para pantallas escritorio y laptop de al menos 1024 pixeles de ancho */
+@media screen and (min-width: 1024px){ 
+
+    body {
+        background-color:  #F0F7F0;; /* márgenes en blanco */
+        margin: 0;
+        padding: 0;
+        color:#4A8F3C;
+    }
+
+   .fondo{
+        max-width: 1200px;
+        margin: 0 auto;      
+    }
+    
+    /*Nota: display: flex; Los elementos se organizan automáticamente en fila
+            o columna dentro del contenedor. Por defecto en fila.*/
+
+    /* HEADER */
+
+    @font-face { 
+        font-family: Source;
+        src: url(/tipografia/Source/Live\ Source\ -\ Demo.ttf);  /* Marca */
+    }
+
+    @font-face { 
+        font-family: Quicksand;   
+        src: url(/tipografia/Quicksand/Quicksand_Light.otf); /* Resto de titulares y texto */
+    } 
+
+    #marca h1{
+        font-family: "Source", sans-serif;
+        font-size: 550%;
+        color: #4A8F3C;
+    }
+
+    .letra{
+        font-family: "Quicksand";
+        font-size: 200%;
+    }
+
+    #cabecera{
+        display: flex;       
+        height: 160px;  
+               
+    }
+
+    #cabecera img {
+        width: 160px;
+        height: 160px;
+    }
+
+    #marca{       
+        width: 1300px;
+        height: 160px;
+        display: flex; 
+        align-items: center;
+        justify-content: center
+    }
+
+    /* MAIN */
+    #presentacion{      
+        background-color: rgb(212, 248, 212);    
+        display: flex;         
+        height: 460px;        
+    }
+
+    #texto_presentacion{        
+        width: 800px;
+        height: 460px;
+        text-align: center;
+        align-content: center;
+    }
+
+    #img_principal{       
+        width: 100%;
+        height: 100%;
+        align-content: center;
+    }
+
+    #carrito{
+        display: flex;
+        justify-content: right;
+        padding-right: 10px;   
+        margin-top: 8px;       
+        height: 68px;        
+    }
+    
+    #img_carrito{      
+        width: 72px;
+        height: 68px;             
+    }
+
+    /*CATEGORIAS*/
+    #marco{        
+        background-color: rgb(212, 248, 212);
+    }
+
+    #imagen_categorias{       
+        display: flex;            
+    }
+
+    .productos{         
+        border-radius: 12px;
+        margin: 19px;      
+        width: 110px;
+        height: 100px;
+    }   
+
+    #fondo_fresa{
+        background-color: pink;
+    }
+
+    #fondo_tomate{
+        background-color: #FF746C;
+    }
+
+    #fondo_carne{
+        background-color: #FFDFC4;
+    }
+
+    #fondo_pescado{
+        background-color: #DCEEFB;
+    }
+
+    #fondo_queso{
+        background-color: #FFF9DB;
+    }
+
+    #fondo_pan{
+        background-color: #eedfc8;
+    }
+
+    #fondo_bebidas{
+        background-color: #c6f1c8;
+    }
+
+    #fondo_limpieza{
+        background-color: #F0FFF4;
+    }
+
+    #nombre_productos{      
+        display: flex; 
+        align-items: center; 
+        height: 30px;      
+    }
+
+    .enlaces_productos{
+        margin: 38.5px;
+        font-family: "Quicksand";
+        font-weight: bold;
+        color: green;  
+        padding: 3px; 
+        text-decoration: none;       
+        border-radius: 10px;     
+    }
+
+    .enlaces_productos:hover{
+        background-color: #50c878;
+        color: white;
+    }
+
+    /* PRODUCTOS DESTACADOS */
+    .productos_destacados{   
+        padding: 1px;    
+        display: flex;
+        width: 100%;
+        height: auto;
+    }
+
+    #enmarcar{        
+        background-color: rgb(212, 248, 212);
+    }
+
+    .imagen_oferta{       
+        display: flex;
+        width: 300px;
+        height: 184px;     
+    }
+
+    .descuento{
+        width: 120px;
+        height: 120px;
+        border-radius: 12px;
+    }
+
+    .producto{       
+        width: 186px;
+        height: 186px;        
+    }
+
+    .ofertas{
+        display: flex;
+        font-family: "Quicksand";
+        font-weight: bold;
+    }
+
+    .producto_en_oferta{           
+        width: 300px;
+        height: 110px;
+        text-align: center;
+    }
+
+    .boton{
+        font-family: "Quicksand";
+        font-weight: bold;
+        padding: 3px;   
+        border-radius: 10px;
+        color: white;
+        background-color:  #50c878;
+        padding-left: 10px;
+        padding-right: 10px;
+    }
+
+    /* PIE */
+
+    h2{
+        font-family: "Quicksand";
+        text-align: center;
+        
+    }
+
+    .pie{       
+        display:flex;
+        justify-content: center;
+        font-family: "Quicksand";
+        font-weight: bold;
+    }
+
+    .datos{           
+        width: 420px;
+        align-content: center;
+        padding-left: 20px;
+    }
+
+    .linea_pie{
+        border: none;          
+        border-top: 2px solid green; 
+    } 
+
+    #borde_pie{
+        border-left: solid 2px green;
+        border-right: solid 2px green;
+    }
+}
+
+/* CSS para tablet mínimo de 768 px y máximo de 1023 pixeles de ancho */
+@media screen and (min-width: 768px) and (max-width: 1023px) {
+        body {
+        background-color:  #F0F7F0;; /* márgenes en blanco */
+        margin: 0;
+        padding: 0;
+        color:#4A8F3C;
+    }
+
+   .fondo{
+        max-width: 1200px;
+        margin: 0 auto;      
+    }
+    
+    /*Nota: display: flex; Los elementos se organizan automáticamente en fila
+            o columna dentro del contenedor. Por defecto en fila.*/
+
+    /* HEADER */
+
+    @font-face { 
+        font-family: Source;
+        src: url(/tipografia/Source/Live\ Source\ -\ Demo.ttf);  /* Marca */
+    }
+
+    @font-face { 
+        font-family: Quicksand;   
+        src: url(/tipografia/Quicksand/Quicksand_Light.otf); /* Resto de titulares y texto */
+    } 
+
+    #marca h1{
+        font-family: "Source", sans-serif;
+        font-size: 550%;
+        color: #4A8F3C;
+    }
+
+    .letra{
+        font-family: "Quicksand";
+        font-size: 200%;
+    }
+
+    #cabecera{
+        display: flex;       
+        height: 160px;  
+               
+    }
+
+    #cabecera img {
+        width: 160px;
+        height: 160px;
+    }
+
+    #marca{       
+        width: 1300px;
+        height: 160px;
+        display: flex; 
+        align-items: center;
+        justify-content: center
+    }
+
+    /* MAIN */
+    #presentacion{      
+        background-color: rgb(212, 248, 212);    
+        display: flex;         
+        height: 460px;        
+    }
+
+    #texto_presentacion{        
+        width: 800px;
+        height: 460px;
+        text-align: center;
+        align-content: center;
+    }
+
+    #img_principal{       
+        width: 100%;
+        height: 100%;
+        align-content: center;
+    }
+
+    #carrito{
+        display: flex;
+        justify-content: right;
+        padding-right: 10px;   
+        margin-top: 8px;       
+        height: 68px;        
+    }
+    
+    #img_carrito{      
+        width: 72px;
+        height: 68px;             
+    }
+
+    /*CATEGORIAS*/
+    #marco{        
+        background-color: rgb(212, 248, 212);
+    }
+
+    #imagen_categorias{       
+        display: flex;            
+    }
+
+    .productos{         
+        border-radius: 12px;
+        margin: 19px;      
+        width: 110px;
+        height: 100px;
+    }   
+
+    #fondo_fresa{
+        background-color: pink;
+    }
+
+    #fondo_tomate{
+        background-color: #FF746C;
+    }
+
+    #fondo_carne{
+        background-color: #FFDFC4;
+    }
+
+    #fondo_pescado{
+        background-color: #DCEEFB;
+    }
+
+    #fondo_queso{
+        background-color: #FFF9DB;
+    }
+
+    #fondo_pan{
+        background-color: #eedfc8;
+    }
+
+    #fondo_bebidas{
+        background-color: #c6f1c8;
+    }
+
+    #fondo_limpieza{
+        background-color: #F0FFF4;
+    }
+
+    #nombre_productos{      
+        display: flex; 
+        align-items: center; 
+        height: 30px;      
+    }
+
+    .enlaces_productos{
+        margin: 38.5px;
+        font-family: "Quicksand";
+        font-weight: bold;
+        color: green;  
+        padding: 3px; 
+        text-decoration: none;       
+        border-radius: 10px;     
+    }
+
+    .enlaces_productos:hover{
+        background-color: #50c878;
+        color: white;
+    }
+
+    /* PRODUCTOS DESTACADOS */
+    .productos_destacados{   
+        padding: 1px;    
+        display: flex;
+        width: 100%;
+        height: auto;
+    }
+
+    #enmarcar{        
+        background-color: rgb(212, 248, 212);
+    }
+
+    .imagen_oferta{       
+        display: flex;
+        width: 300px;
+        height: 184px;     
+    }
+
+    .descuento{
+        width: 120px;
+        height: 120px;
+        border-radius: 12px;
+    }
+
+    .producto{       
+        width: 186px;
+        height: 186px;        
+    }
+
+    .ofertas{
+        display: flex;
+        font-family: "Quicksand";
+        font-weight: bold;
+    }
+
+    .producto_en_oferta{           
+        width: 300px;
+        height: 110px;
+        text-align: center;
+    }
+
+    .boton{
+        font-family: "Quicksand";
+        font-weight: bold;
+        padding: 3px;   
+        border-radius: 10px;
+        color: white;
+        background-color:  #50c878;
+        padding-left: 10px;
+        padding-right: 10px;
+    }
+
+    /* PIE */
+
+    h2{
+        font-family: "Quicksand";
+        text-align: center;
+        
+    }
+
+    .pie{       
+        display:flex;
+        justify-content: center;
+        font-family: "Quicksand";
+        font-weight: bold;
+    }
+
+    .datos{           
+        width: 420px;
+        align-content: center;
+        padding-left: 20px;
+    }
+
+    .linea_pie{
+        border: none;          
+        border-top: 2px solid green; 
+    } 
+
+    #borde_pie{
+        border-left: solid 2px green;
+        border-right: solid 2px green;
+    }
+
+}
+
+/* CSS para moviles con pantalla máximo de 767 px de ancho */
+@media screen and (max-width: 767px) {
+        body {
+        background-color:  #F0F7F0;; /* márgenes en blanco */
+        margin: 0;
+        padding: 0;
+        color:#4A8F3C;
+    }
+
+   .fondo{
+        max-width: 1200px;
+        margin: 0 auto;      
+    }
+    
+    /*Nota: display: flex; Los elementos se organizan automáticamente en fila
+            o columna dentro del contenedor. Por defecto en fila.*/
+
+    /* HEADER */
+
+    @font-face { 
+        font-family: Source;
+        src: url(/tipografia/Source/Live\ Source\ -\ Demo.ttf);  /* Marca */
+    }
+
+    @font-face { 
+        font-family: Quicksand;   
+        src: url(/tipografia/Quicksand/Quicksand_Light.otf); /* Resto de titulares y texto */
+    } 
+
+    #marca h1{
+        font-family: "Source", sans-serif;
+        font-size: 550%;
+        color: #4A8F3C;
+    }
+
+    .letra{
+        font-family: "Quicksand";
+        font-size: 200%;
+    }
+
+    #cabecera{
+        display: flex;       
+        height: 160px;  
+               
+    }
+
+    #cabecera img {
+        width: 160px;
+        height: 160px;
+    }
+
+    #marca{       
+        width: 1300px;
+        height: 160px;
+        display: flex; 
+        align-items: center;
+        justify-content: center
+    }
+
+    /* MAIN */
+    #presentacion{      
+        background-color: rgb(212, 248, 212);    
+        display: flex;         
+        height: 460px;        
+    }
+
+    #texto_presentacion{        
+        width: 800px;
+        height: 460px;
+        text-align: center;
+        align-content: center;
+    }
+
+    #img_principal{       
+        width: 100%;
+        height: 100%;
+        align-content: center;
+    }
+
+    #carrito{
+        display: flex;
+        justify-content: right;
+        padding-right: 10px;   
+        margin-top: 8px;       
+        height: 68px;        
+    }
+    
+    #img_carrito{      
+        width: 72px;
+        height: 68px;             
+    }
+
+    /*CATEGORIAS*/
+    #marco{        
+        background-color: rgb(212, 248, 212);
+    }
+
+    #imagen_categorias{       
+        display: flex;            
+    }
+
+    .productos{         
+        border-radius: 12px;
+        margin: 19px;      
+        width: 110px;
+        height: 100px;
+    }   
+
+    #fondo_fresa{
+        background-color: pink;
+    }
+
+    #fondo_tomate{
+        background-color: #FF746C;
+    }
+
+    #fondo_carne{
+        background-color: #FFDFC4;
+    }
+
+    #fondo_pescado{
+        background-color: #DCEEFB;
+    }
+
+    #fondo_queso{
+        background-color: #FFF9DB;
+    }
+
+    #fondo_pan{
+        background-color: #eedfc8;
+    }
+
+    #fondo_bebidas{
+        background-color: #c6f1c8;
+    }
+
+    #fondo_limpieza{
+        background-color: #F0FFF4;
+    }
+
+    #nombre_productos{      
+        display: flex; 
+        align-items: center; 
+        height: 30px;      
+    }
+
+    .enlaces_productos{
+        margin: 38.5px;
+        font-family: "Quicksand";
+        font-weight: bold;
+        color: green;  
+        padding: 3px; 
+        text-decoration: none;       
+        border-radius: 10px;     
+    }
+
+    .enlaces_productos:hover{
+        background-color: #50c878;
+        color: white;
+    }
+
+    /* PRODUCTOS DESTACADOS */
+    .productos_destacados{   
+        padding: 1px;    
+        display: flex;
+        width: 100%;
+        height: auto;
+    }
+
+    #enmarcar{        
+        background-color: rgb(212, 248, 212);
+    }
+
+    .imagen_oferta{       
+        display: flex;
+        width: 300px;
+        height: 184px;     
+    }
+
+    .descuento{
+        width: 120px;
+        height: 120px;
+        border-radius: 12px;
+    }
+
+    .producto{       
+        width: 186px;
+        height: 186px;        
+    }
+
+    .ofertas{
+        display: flex;
+        font-family: "Quicksand";
+        font-weight: bold;
+    }
+
+    .producto_en_oferta{           
+        width: 300px;
+        height: 110px;
+        text-align: center;
+    }
+
+    .boton{
+        font-family: "Quicksand";
+        font-weight: bold;
+        padding: 3px;   
+        border-radius: 10px;
+        color: white;
+        background-color:  #50c878;
+        padding-left: 10px;
+        padding-right: 10px;
+    }
+
+    /* PIE */
+
+    h2{
+        font-family: "Quicksand";
+        text-align: center;
+        
+    }
+
+    .pie{       
+        display:flex;
+        justify-content: center;
+        font-family: "Quicksand";
+        font-weight: bold;
+    }
+
+    .datos{           
+        width: 420px;
+        align-content: center;
+        padding-left: 20px;
+    }
+
+    .linea_pie{
+        border: none;          
+        border-top: 2px solid green; 
+    } 
+
+    #borde_pie{
+        border-left: solid 2px green;
+        border-right: solid 2px green;
+    }
+
+}

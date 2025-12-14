@@ -1,0 +1,444 @@
+/* CSS para pantallas escritorio y laptop de al menos 1024 pixeles de ancho */
+@media screen and (min-width: 1024px){
+
+    body {
+        background-color: #F0F7F0; /* márgenes en blanco */
+        margin: 0;
+        padding: 0;
+        color:hsl(110, 41%, 40%);
+        font-family: "Quicksand";
+        font-weight: bolder;
+    }
+    
+   #fondo{
+        max-width: 1200px;
+        margin: 0 auto;      
+    }
+
+    
+    @font-face { 
+        font-family: Source;
+        src: url(/tipografia/Source/Live\ Source\ -\ Demo.ttf);  /* Marca */
+    }
+
+    @font-face { 
+        font-family: Quicksand;   
+        src: url(/tipografia/Quicksand/Quicksand_Light.otf); /* Resto de titulares y texto */
+    }  
+    
+    #marca h1{
+        font-family: "Source", sans-serif;
+        font-size: 550%;
+        color: #4A8F3C;             
+    }
+    
+    #marca{       
+        width: 1300px;
+        height: 160px;
+        display: flex; 
+        align-items: center;
+        justify-content: center
+    }
+
+    #cabecera{
+        display: flex;       
+        height: 160px;  
+               
+    }
+
+    #cabecera img {
+        width: 160px;
+        height: 160px;
+    }
+
+    header{
+        margin-bottom: 10px;
+    }
+
+    input{
+        margin: 10px;
+        padding: 6px;
+        width: 20%;
+    }
+
+    #nombre{
+        margin-right: 42px;
+    }
+
+    #apellidos{
+        margin-right: 36px;
+    }
+
+    #telefono{
+        margin-right: 40px;
+    }
+
+    #direccion{
+        margin-right: 24px;
+    }
+
+    #logo{
+        width: 160px;
+        height: 160px;
+    }
+
+    /* FAQ */
+
+    .contenedor_FAQ{
+        margin-top: 40px;
+    }
+   
+
+    h3{
+        background: url(/imagenes/signos/signo_positivo.png) no-repeat 0 11px;
+        background-size: 16px 16px; /* ajusta el tamaño deseado de la imagen de fondo */
+        padding: 10px 0 0 25px;
+        cursor: pointer; /*El cursor cambia a una mano*/
+    } /*El signo + al formar parte de la caja funciona cuando hacemos clic en el.
+            El cero indica la posición horizontal del fondo
+            11px la posición vertical del fondo
+            Es una imagen de fondo que podemos posicionar dentro de la caja que alberga
+            los h3*/
+
+    h3.cerrar {
+        background: url(/imagenes/signos/signo_negativo.png) no-repeat 0 11px;
+        background-size: 16px 16px;
+        padding: 10px 0 0 25px;
+        cursor: pointer;
+    }
+
+    p {margin-left: 30px;}
+
+    /* Enlace de vuelta a la página principal*/
+
+    .casa{
+        width: 50px;
+        height: 50px;
+        margin-top: 240px;
+    }
+
+    /* Footer */
+
+    h2{      
+        text-align: center;        
+    }
+
+    .pie{       
+        display:flex;
+        justify-content: center;      
+        font-weight: bold;
+    }
+
+    .datos{           
+        width: 420px;
+        align-content: center;
+        padding-left: 20px;
+    }
+
+    .linea_pie{
+        border: none;          
+        border-top: 2px solid green; 
+    } 
+
+    #borde_pie{
+        border-left: solid 2px green;
+        border-right: solid 2px green;
+    }  
+
+}
+
+/* CSS para tablet mínimo de 768 px y máximo de 1023 pixeles de ancho */
+@media screen and (min-width: 768px) and (max-width: 1023px) {
+      body {
+        background-color: #F0F7F0; /* márgenes en blanco */
+        margin: 0;
+        padding: 0;
+        color:hsl(110, 41%, 40%);
+        font-family: "Quicksand";
+        font-weight: bolder;
+    }
+    
+   #fondo{
+        max-width: 1200px;
+        margin: 0 auto;      
+    }
+
+    
+    @font-face { 
+        font-family: Source;
+        src: url(/tipografia/Source/Live\ Source\ -\ Demo.ttf);  /* Marca */
+    }
+
+    @font-face { 
+        font-family: Quicksand;   
+        src: url(/tipografia/Quicksand/Quicksand_Light.otf); /* Resto de titulares y texto */
+    }  
+    
+    #marca h1{
+        font-family: "Source", sans-serif;
+        font-size: 550%;
+        color: #4A8F3C;             
+    }
+    
+    #marca{       
+        width: 1300px;
+        height: 160px;
+        display: flex; 
+        align-items: center;
+        justify-content: center
+    }
+
+    #cabecera{
+        display: flex;       
+        height: 160px;  
+               
+    }
+
+    #cabecera img {
+        width: 160px;
+        height: 160px;
+    }
+
+    header{
+        margin-bottom: 10px;
+    }
+
+    input{
+        margin: 10px;
+        padding: 6px;
+        width: 20%;
+    }
+
+    #nombre{
+        margin-right: 42px;
+    }
+
+    #apellidos{
+        margin-right: 36px;
+    }
+
+    #telefono{
+        margin-right: 40px;
+    }
+
+    #direccion{
+        margin-right: 24px;
+    }
+
+    #logo{
+        width: 160px;
+        height: 160px;
+    }
+
+    /* FAQ */
+
+    .contenedor_FAQ{
+        margin-top: 40px;
+    }
+   
+
+    h3{
+        background: url(/imagenes/signos/signo_positivo.png) no-repeat 0 11px;
+        background-size: 16px 16px; /* ajusta el tamaño deseado de la imagen de fondo */
+        padding: 10px 0 0 25px;
+        cursor: pointer; /*El cursor cambia a una mano*/
+    } /*El signo + al formar parte de la caja funciona cuando hacemos clic en el.
+            El cero indica la posición horizontal del fondo
+            11px la posición vertical del fondo
+            Es una imagen de fondo que podemos posicionar dentro de la caja que alberga
+            los h3*/
+
+    h3.cerrar {
+        background: url(/imagenes/signos/signo_negativo.png) no-repeat 0 11px;
+        background-size: 16px 16px;
+        padding: 10px 0 0 25px;
+        cursor: pointer;
+    }
+
+    p {margin-left: 30px;}
+
+    /* Enlace de vuelta a la página principal*/
+
+    .casa{
+        width: 50px;
+        height: 50px;
+        margin-top: 240px;
+    }
+
+    /* Footer */
+
+    h2{      
+        text-align: center;        
+    }
+
+    .pie{       
+        display:flex;
+        justify-content: center;      
+        font-weight: bold;
+    }
+
+    .datos{           
+        width: 420px;
+        align-content: center;
+        padding-left: 20px;
+    }
+
+    .linea_pie{
+        border: none;          
+        border-top: 2px solid green; 
+    } 
+
+    #borde_pie{
+        border-left: solid 2px green;
+        border-right: solid 2px green;
+    }  
+
+}
+
+/* CSS para moviles con pantalla máximo de 767 px de ancho */
+@media screen and (max-width: 767px) {
+      body {
+        background-color: #F0F7F0; /* márgenes en blanco */
+        margin: 0;
+        padding: 0;
+        color:hsl(110, 41%, 40%);
+        font-family: "Quicksand";
+        font-weight: bolder;
+    }
+    
+   #fondo{
+        max-width: 1200px;
+        margin: 0 auto;      
+    }
+
+    
+    @font-face { 
+        font-family: Source;
+        src: url(/tipografia/Source/Live\ Source\ -\ Demo.ttf);  /* Marca */
+    }
+
+    @font-face { 
+        font-family: Quicksand;   
+        src: url(/tipografia/Quicksand/Quicksand_Light.otf); /* Resto de titulares y texto */
+    }  
+    
+    #marca h1{
+        font-family: "Source", sans-serif;
+        font-size: 550%;
+        color: #4A8F3C;             
+    }
+    
+    #marca{       
+        width: 1300px;
+        height: 160px;
+        display: flex; 
+        align-items: center;
+        justify-content: center
+    }
+
+    #cabecera{
+        display: flex;       
+        height: 160px;  
+               
+    }
+
+    #cabecera img {
+        width: 160px;
+        height: 160px;
+    }
+
+    header{
+        margin-bottom: 10px;
+    }
+
+    input{
+        margin: 10px;
+        padding: 6px;
+        width: 20%;
+    }
+
+    #nombre{
+        margin-right: 42px;
+    }
+
+    #apellidos{
+        margin-right: 36px;
+    }
+
+    #telefono{
+        margin-right: 40px;
+    }
+
+    #direccion{
+        margin-right: 24px;
+    }
+
+    #logo{
+        width: 160px;
+        height: 160px;
+    }
+
+    /* FAQ */
+
+    .contenedor_FAQ{
+        margin-top: 40px;
+    }
+   
+
+    h3{
+        background: url(/imagenes/signos/signo_positivo.png) no-repeat 0 11px;
+        background-size: 16px 16px; /* ajusta el tamaño deseado de la imagen de fondo */
+        padding: 10px 0 0 25px;
+        cursor: pointer; /*El cursor cambia a una mano*/
+    } /*El signo + al formar parte de la caja funciona cuando hacemos clic en el.
+            El cero indica la posición horizontal del fondo
+            11px la posición vertical del fondo
+            Es una imagen de fondo que podemos posicionar dentro de la caja que alberga
+            los h3*/
+
+    h3.cerrar {
+        background: url(/imagenes/signos/signo_negativo.png) no-repeat 0 11px;
+        background-size: 16px 16px;
+        padding: 10px 0 0 25px;
+        cursor: pointer;
+    }
+
+    p {margin-left: 30px;}
+
+    /* Enlace de vuelta a la página principal*/
+
+    .casa{
+        width: 50px;
+        height: 50px;
+        margin-top: 240px;
+    }
+
+    /* Footer */
+
+    h2{      
+        text-align: center;        
+    }
+
+    .pie{       
+        display:flex;
+        justify-content: center;      
+        font-weight: bold;
+    }
+
+    .datos{           
+        width: 420px;
+        align-content: center;
+        padding-left: 20px;
+    }
+
+    .linea_pie{
+        border: none;          
+        border-top: 2px solid green; 
+    } 
+
+    #borde_pie{
+        border-left: solid 2px green;
+        border-right: solid 2px green;
+    }  
+
+}
